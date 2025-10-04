@@ -1,0 +1,25 @@
+{
+	"name": "STM32",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"runArgs": [
+		"--privileged",
+		"--device=/dev/bus/usb:/dev/bus/usb",
+		"--group-add=dialout"
+	],
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-python.python",
+				"marus25.cortex-debug",
+				"ms-vscode.cpptools",
+				"github.copilot",
+				"github.copilot-chat",
+				"ms-vscode.cmake-tools",
+				"ms-vscode.vscode-serial-monitor"
+			]
+		}
+	},
+	"remoteUser": "vscode"
+}
